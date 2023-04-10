@@ -1,5 +1,3 @@
-# Developer's Wiki
-
 _Welcome to the Intermediate-Python training Wiki!_
 The idea of this wiki is to organise and track ideas while rewriting the training material (contents, slides, exercises).
 Let's make this training as much fun as possible :slightly_smiling_face:
