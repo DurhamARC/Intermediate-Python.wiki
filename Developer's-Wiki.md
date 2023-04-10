@@ -27,7 +27,7 @@ _(Section to collect ideas)_
 
 TBD
 
-1. Using some package to demonstrate how Python classes work in [exercises](#weight_lifting_man-exercises). The 1st package which came to my mind is jinja2 for code generation (which is used in one of my projects), but it is probably too advanced for teaching purposes. Something easier and more likely to be used by students in their own projects is sought for.
+1. Using some package to demonstrate how Python classes work in [exercises](#weight_lifting_man-exercises). The 1st package which came to my mind is [jinja2](https://blog.kangz.net/posts/2016/08/31/code-generation-the-easier-way/) for code generation (which is used in one of my projects), but it is probably too advanced for teaching purposes. Something easier and more likely to be used by students in their own projects is sought for.
 
 ## :open_book: Contents
 _(Section to create the final contents :watch: WIP)_
